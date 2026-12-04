@@ -1,0 +1,3 @@
+[submodule "darts-devkit-cpp"]
+	path = darts-devkit-cpp
+	url = ../darts-devkit-cpp
